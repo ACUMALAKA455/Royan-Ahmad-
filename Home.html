@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekstrakurikuler SMK Cibening</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #003b73, #0074b7);
+            color: white;
+        }
+
+        .welcome {
+            text-align: center;
+            padding: 30px;
+            animation: muncul 1s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo {
+            width: 130px;
+            height: 130px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 20px auto;
+        }
+
+        h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            background: white;
+            color: #003b73;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            background: #e6f4ff;
+        }
+
+        @keyframes muncul {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .logo { width: 100px; height: 100px; }
+            h1 { font-size: 28px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome">
+
+        <!-- Logo SMK Cibening -->
+        <img src="img/cibening.png" alt="Logo SMK Cibening" class="logo">
+
+        <h1>SELAMAT DATANG</h1>
+
+        <h2>Ekstrakurikuler SMK Cibening</h2>
+
+        <p>
+            Temukan berbagai kegiatan ekstrakurikuler
+            dan kembangkan bakat serta minatmu.
+        </p>
+
+        <a href="Dashboard.html" class="btn">
+            MASUK
+        </a>
+
+    </div>
+
+</body>
+</html>
